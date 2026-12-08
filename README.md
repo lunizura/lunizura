@@ -10,9 +10,23 @@ Driven by understanding software below the abstraction layer—from reversing un
 
 ---
 
+## Zero-Dependency Binary, Reverse Engineering & 3D Toolkit
+
+| Tool | Focus | Live Demo | Release |
+| :--- | :--- | :---: | :---: |
+| [`glbdiff`](https://github.com/lunizura/glbdiff) | Semantic diff, CI budget gate, Git `textconv` & 3D HTML5 inspector for glTF/GLB assets | [Live Demo](https://lunizura.github.io/glbdiff/) | [`v0.1.0`](https://github.com/lunizura/glbdiff/releases/tag/v0.1.0) |
+| [`patchradar`](https://github.com/lunizura/patchradar) | PE32+/ELF64 semantic binary patch differ, 1-day CVE triage & SARIF 2.1.0 gate | [Live Demo](https://lunizura.github.io/patchradar/) | [`v0.1.0`](https://github.com/lunizura/patchradar/releases/tag/v0.1.0) |
+| [`wirespec`](https://github.com/lunizura/wirespec) | PCAP/PCAPNG protocol RE -> Wireshark Lua, Kaitai `.ksy` & C++20 dissectors | [Live Demo](https://lunizura.github.io/wirespec/) | [`v0.1.0`](https://github.com/lunizura/wirespec/releases/tag/v0.1.0) |
+| [`codecforge`](https://github.com/lunizura/codecforge) | Infer unknown binary formats -> round-trip-verified Python, C++20 & Kaitai codecs | [Live Demo](https://lunizura.github.io/codecforge/) | [`v0.1.0`](https://github.com/lunizura/codecforge/releases/tag/v0.1.0) |
+| [`dllshim`](https://github.com/lunizura/dllshim) | NONAME/DATA-safe x64 Windows proxy DLLs & Win64 C++20 live JSONL API tracers | [Live Demo](https://lunizura.github.io/dllshim/) | [`v0.1.0`](https://github.com/lunizura/dllshim/releases/tag/v0.1.0) |
+| [`structforge`](https://github.com/lunizura/structforge) | PE64/ELF64 RTTI & VTable harvester, heap-dump struct recovery & C++20 SDKs | [Live Demo](https://lunizura.github.io/structforge/) | [`v0.1.0`](https://github.com/lunizura/structforge/releases/tag/v0.1.0) |
+| [`sigforge`](https://github.com/lunizura/sigforge) | Compiler-resilient x86-64 AOB signature synthesis & AVX2 C++20 scanners | [Live Demo](https://lunizura.github.io/sigforge/) | [`v0.1.0`](https://github.com/lunizura/sigforge/releases/tag/v0.1.0) |
+
+---
+
 ## Featured Engineering Projects
 
-### [glbdiff: Zero-Dependency glTF 2.0 Semantic Diff, CI Budget Gate & 3D Inspector](https://github.com/lunizura/glbdiff)
+### [glbdiff: Zero-Dependency glTF 2.0 Semantic Diff, CI Budget Gate & 3D Inspector](https://github.com/lunizura/glbdiff) · [Live Demo](https://lunizura.github.io/glbdiff/)
 > **Stack:** Python 3.10+ (Zero Dependencies) • Khronos glTF 2.0 Binary Parser • HTML5 Canvas 3D • Pytest (28 Tests)
 
 A semantic diff tool, breaking-change detector, Git `textconv` driver, CI budget gate, and offline dual-canvas 3D inspector for `.glb`/`.gltf` assets (`v0.1.0`):
@@ -22,7 +36,23 @@ A semantic diff tool, breaking-change detector, Git `textconv` driver, CI budget
 
 ---
 
-### [codecforge: Autonomous Binary Format RE Synthesizer & Multi-Target Codec Compiler](https://github.com/lunizura/codecforge)
+### [patchradar: Semantic PE32+/ELF64 Binary Patch Differ & 1-Day CVE Triage](https://github.com/lunizura/patchradar) · [Live Demo](https://lunizura.github.io/patchradar/)
+> **Stack:** Python 3.10+ (Zero Dependencies) • x86-64 ILD • SARIF 2.1.0 • Pytest (33 Tests)
+
+A Git `textconv` driver, silent vulnerability-patch hunter, and standalone HTML5 side-by-side disassembly diff inspector (`v0.1.0`):
+- **Relocation-Normalized IR:** Decodes PE32+ & ELF64 sections and normalizes `E8` calls, IAT/PLT thunks, and string xrefs for **0% relocation noise** on untouched shifted functions.
+- **Silent 1-Day CVE Triage:** Flags replaced unsafe sinks (`CRITICAL`), bounds/integer-overflow guards (`HIGH`), and mitigation regressions (`ASLR`, `NX`, `CFG`, `/GS`) with CI SARIF 2.1.0 gating.
+
+---
+
+### [wirespec: Zero-Dependency PCAP/PCAPNG Protocol RE & Dissector Compiler](https://github.com/lunizura/wirespec) · [Live Demo](https://lunizura.github.io/wirespec/)
+> **Stack:** Python 3.10+ (Zero Dependencies) • Kaitai `.ksy` • Wireshark Lua • C++20 `std::span` • Pytest (30 Tests)
+
+Reconstructs wire protocols from `.pcap`/`.pcapng` captures, proves framing resilience via a 3-Gate 100-trial TCP fuzzer, and compiles Wireshark `.lua` (`dissect_tcp_pdus`), `#pragma once` C++20 zero-copy dissectors, Python `StreamFramer`s, and interactive HTML5 packet waterfalls (`v0.1.0`).
+
+---
+
+### [codecforge: Autonomous Binary Format RE Synthesizer & Multi-Target Codec Compiler](https://github.com/lunizura/codecforge) · [Live Demo](https://lunizura.github.io/codecforge/)
 > **Stack:** Python 3.10+ • C++20 / Python / Kaitai Struct (`.ksy`) Codegen • Pytest (51 Tests)
 
 An autonomous, round-trip-verified binary format reverse-engineering synthesizer, code generator, and visual byte-map inspector (`v0.1.0`):
@@ -75,6 +105,9 @@ A live Windows process memory editor and `.fm` save-stream parser for Football M
 
 | Repository | Stack | Highlights | Links |
 | :--- | :--- | :--- | :---: |
+| [`marrow-kiroween`](https://github.com/lunizura/marrow-kiroween) | TypeScript • React | 450 LOC pure-TS collaborative kernel powering 3 live multi-user AI worlds (Kiroween 2026) | [Live Demo](https://marrow-kiroween.vercel.app) |
+| [`vaultbrief`](https://github.com/lunizura/vaultbrief) | TypeScript • Firebase AI | Zero-leak hybrid document review studio (Chrome Gemini Nano 4 + `gemini-4-hydrogen`) | [Live Demo](https://vaultbrief-b2ea7.web.app) |
+| [`prismvault`](https://github.com/lunizura/prismvault) | TypeScript • Devvit • Redis | Daily 6x6 laser & prism optical puzzle built natively for Reddit | [Repo](https://github.com/lunizura/prismvault) |
 | [`discord-wordle-destroyer`](https://github.com/lunizura/discord-wordle-destroyer) | C99 • Raylib 6.0 | 120 FPS frosted-glass Wordle solver using Shannon entropy & procedural C audio (`v1.0.1`) | [Release](https://github.com/lunizura/discord-wordle-destroyer/releases) |
 | [`c-midterm-arena`](https://github.com/lunizura/c-midterm-arena) | C99 • HTML5/JS | Interactive CS101 C exam trap debugger (100 traps, visual memory stepper, CLI + Desktop + Web) | [Live Demo](https://lunizura.github.io/c-midterm-arena/) |
 | [`minecraft-mod-menu`](https://github.com/lunizura/minecraft-mod-menu) | Python • NBT • CTk | Lossless binary NBT save editor, God-item forge & Hardcore reviver for Minecraft 26.x / 1.21 | [Release](https://github.com/lunizura/minecraft-mod-menu/releases) |
@@ -87,10 +120,10 @@ A live Windows process memory editor and `.fm` save-stream parser for Football M
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | Python, C++20, C (C99), JavaScript, SQL, PowerShell |
-| **Systems & Reverse Engineering** | Win32 API, Windows Internals, Process Memory Analysis, Binary Format RE, Kaitai Struct, Ghidra SRE, x64dbg, Cheat Engine |
+| **Languages** | Python, C++20, C (C99), TypeScript, JavaScript, SQL, PowerShell |
+| **Systems & Reverse Engineering** | Win32 API, PE32+ / ELF64, Windows Internals, Process Memory Analysis, Binary Format RE, PCAP / Wireshark Lua, Kaitai Struct, Ghidra SRE, x64dbg, Cheat Engine |
 | **3D Graphics & Rendering** | glTF 2.0 Binary Compilation, Software Rasterization, Raylib, Unity Asset Extraction, Blender |
-| **Engineering & Tooling** | CMake, GitHub Actions CI, Clang ASan/UBSan, Pytest/Unittest, Ruff, Flask, PostgreSQL, Git |
+| **Engineering & Tooling** | CMake, GitHub Actions CI, SARIF 2.1.0, Clang ASan/UBSan, Pytest/Unittest, Ruff, Flask, PostgreSQL, Git |
 
 ---
 
