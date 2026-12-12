@@ -4,9 +4,10 @@
 
 ## About
 
-Undergraduate Computer Science student at **Universitas Sebelas Maret (UNS)** focused on **cybersecurity, reverse engineering, systems programming (C / C++20), Windows process internals, and binary asset pipelines**.
+Undergraduate Computer Science student at **Universitas Sebelas Maret (UNS)** focused on **cybersecurity, reverse engineering, systems programming (C / C++20), game modification, Windows process internals, and binary asset pipelines**.
 
-Driven by understanding software below the abstraction layer—from reversing undocumented binary file formats and inspecting live Win32 memory structures to building zero-dependency C++20 engines, standalone glTF 2.0 compilers, and civic open-data tools.
+Driven by understanding software below the abstraction layer—from reversing undocumented binary file formats and inspecting live Win32 memory structures to building zero-dependency C++20 engines, standalone glTF 2.0 compilers, and civic open-data tools, also because of hobby.
+
 
 ---
 
