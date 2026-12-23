@@ -8,7 +8,7 @@ binary formats, game modding and security. Also because of hobby.
 
 - **[uma-chibi-re](https://github.com/lunizura/uma-chibi-re)**: offline suite that extracts Umamusume chibi 3D models into `.glb` files
 - **[digital-works-compiler](https://github.com/lunizura/digital-works-compiler)**: a reverse-engineered spec and compiler for Digital Works `.dwm` circuit files, with 226 tests
-- **[keketatan-univ-indonesia](https://github.com/lunizura/keketatan-univ-indonesia)**: a choice-portfolio simulator for Indonesian university admissions ([live demo](https://lunizura.github.io/keketatan-univ-indonesia/))
+- **[keketatan-univ-indonesia](https://github.com/lunizura/keketatan-univ-indonesia)**: a choice-portfolio simulator for Indonesian university admissions, using illustrative data ([live demo](https://lunizura.github.io/keketatan-univ-indonesia/))
 
 ## More work
 
