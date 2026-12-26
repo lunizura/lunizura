@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner_tracen_night.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner_tracen_sunset.webp" />
+    <img alt="LUNIZURA — Fuji Kiseki & Gold City at Tracen Academy" src="./assets/banner_tracen_night.webp" width="100%" />
+  </picture>
+</p>
+
 # Hi, I'm Izu
 
 Computer Science student at Universitas Sebelas Maret (UNS).
